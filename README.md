@@ -216,3 +216,15 @@ PRs welcome. Add real, reusable skills, keep descriptions precise, and include a
     <img src="https://img.shields.io/badge/Get_Started_Free-4F46E5?style=for-the-badge" alt="Get Started"/>
   </a>
 </p>
+
+---
+
+## About this fork
+
+This repository is a fork of [composio-community/awesome-codex-skills](https://github.com/composio-community/awesome-codex-skills).
+
+To write a skill, compare the [minimal template](template-skill/) with a focused example such as [changelog-generator](changelog-generator/). The [skill-creator guide](skill-creator/) covers how to turn a workflow into reusable instructions.
+
+## Author of the fork notes
+
+Aditya Basavaraj
